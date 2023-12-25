@@ -45,3 +45,11 @@ jobs:
 
     - name: Push nuget package
       run: nuget push MRoessler.DotnetAnalyzerConfig.${{ inputs.release-version }}.nupkg -ApiKey ${{ secrets.GITHUB_TOKEN }} -Source github
+
+    - name: Publish Github Release
+      uses: ncipollo/release-action@v1
+      with:
+        tag: "release/${{ inputs.release-version }}"
+        artifacts: MRoessler.DotnetAnalyzerConfig.${{ inputs.release-version }}.nupkg
+        generateReleaseNotes: true
+        draft: false
