@@ -44,4 +44,4 @@ jobs:
       run: nuget pack ./DotnetAnalyzerConfig.nuspec -Version ${{ inputs.release-version }}
 
     - name: Push nuget package
-      run: nuget push GithubDotnetResultsExporter.Csl/bin/Release/GithubDotnetResultsExporter.${{ inputs.release-version }}.nupkg --api-key ${{ secrets.GITHUB_TOKEN }} --source "github"
+      run: nuget push MRoessler.DotnetAnalyzerConfig.${{ inputs.release-version }}.nupkg -ApiKey ${{ secrets.GITHUB_TOKEN }} -Source "github"
