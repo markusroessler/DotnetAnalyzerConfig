@@ -28,7 +28,7 @@ jobs:
         nuget-api-key: ${{ secrets.GITHUB_TOKEN }}
 
     - name: Init nuget source
-      run: nuget sources Add -username markusroessler -password foobar -StorePasswordInClearText -name github -Source "https://nuget.pkg.github.com/markusroessler/index.json"
+      run: nuget sources Add -username markusroessler -password ${{ secrets.GITHUB_TOKEN }} -StorePasswordInClearText -name github -Source "https://nuget.pkg.github.com/markusroessler/index.json"
 
     - name: Git Config
       run: |
@@ -44,4 +44,4 @@ jobs:
       run: nuget pack ./DotnetAnalyzerConfig.nuspec -Version ${{ inputs.release-version }}
 
     - name: Push nuget package
-      run: nuget push MRoessler.DotnetAnalyzerConfig.${{ inputs.release-version }}.nupkg -ApiKey ${{ secrets.GITHUB_TOKEN }} -Source "github"
+      run: nuget push MRoessler.DotnetAnalyzerConfig.${{ inputs.release-version }}.nupkg -ApiKey ${{ secrets.GITHUB_TOKEN }} -Source github
