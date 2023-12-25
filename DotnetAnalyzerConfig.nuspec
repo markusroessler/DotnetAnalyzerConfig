@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>MRoessler.DotnetAnalyzerConfig</id>
+    <description>MRoessler.DotnetAnalyzerConfig</description>
+    <version>1.0.0-local.1</version>
+    <authors>mroessler</authors>
+    <repository type="git" />
+    <contentFiles>
+      <files include="any/MRoessler.DotnetAnalyzerConfig.globalconfig" buildAction="Content" copyToOutput="true" />
+    </contentFiles>
+  </metadata>
+  <files>
+    <file src=".\DotnetAnalyzerConfig.globalconfig" target="contentFiles\any\MRoessler.DotnetAnalyzerConfig.globalconfig" />
+    <file src=".\DotnetAnalyzerConfig.props" target="build\MRoessler.DotnetAnalyzerConfig.props" />
+  </files>
+</package>
