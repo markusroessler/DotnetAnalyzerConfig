@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>DotnetEditorConfig</id>
+    <version>1.0.0-local.1</version>
+    <authors>DotnetEditorConfig</authors>
+    <description>Package Description</description>
+    <repository type="git" />
+    <contentFiles>
+      <files include="any/DotnetEditorConfig.globalconfig" buildAction="Content" copyToOutput="true" />
+    </contentFiles>
+  </metadata>
+  <files>
+    <file src=".\DotnetEditorConfig.globalconfig" target="contentFiles\any\DotnetEditorConfig.globalconfig" />
+    <file src=".\DotnetEditorConfig.props" target="build\DotnetEditorConfig.props" />
+  </files>
+</package>
