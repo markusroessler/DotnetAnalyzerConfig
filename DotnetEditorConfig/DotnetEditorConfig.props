@@ -1,0 +1,10 @@
+<Project>
+    <PropertyGroup>
+      <AnalysisMode>All</AnalysisMode>
+      <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <GlobalAnalyzerConfigFiles Include="$(OutputPath)\DotnetEditorConfig.globalconfig" />
+    </ItemGroup>
+  </Project>
