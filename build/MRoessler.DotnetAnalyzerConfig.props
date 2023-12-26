@@ -5,6 +5,6 @@
     </PropertyGroup>
 
     <ItemGroup>
-      <GlobalAnalyzerConfigFiles Include="$(OutputPath)\MRoessler.DotnetAnalyzerConfig.globalconfig" />
+      <GlobalAnalyzerConfigFiles Include="$(MSBuildThisFileDirectory)\MRoessler.DotnetAnalyzerConfig.globalconfig" />
     </ItemGroup>
   </Project>

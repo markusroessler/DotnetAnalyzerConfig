@@ -6,8 +6,5 @@
     <version>1.0.0-local.1</version>
     <authors>mroessler</authors>
     <repository type="git" />
-    <contentFiles>
-      <files include="any/any/MRoessler.DotnetAnalyzerConfig.globalconfig" buildAction="Content" copyToOutput="true" />
-    </contentFiles>
   </metadata>
 </package>
