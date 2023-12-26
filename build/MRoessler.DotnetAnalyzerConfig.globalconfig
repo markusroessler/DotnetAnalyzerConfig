@@ -44,3 +44,6 @@ dotnet_diagnostic.CA1062.severity = none
 
 # Specify StringComparison for clarity (note: to noisy - CA1310 should be sufficient)
 dotnet_diagnostic.CA1307.severity = none
+
+# CA1848: Use the LoggerMessage delegates
+dotnet_diagnostic.CA1848.severity = suggestion
