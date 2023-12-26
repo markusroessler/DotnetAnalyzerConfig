@@ -6,11 +6,11 @@ is_global = true
 ##############
 dotnet_naming_rule.private_fields_underscored.symbols  = private_fields
 dotnet_naming_rule.private_fields_underscored.style    = prefix_underscore
-dotnet_naming_rule.private_fields_underscored.severity = suggestion
+dotnet_naming_rule.private_fields_underscored.severity = warning
 
 dotnet_naming_rule.const_fields_not_underscored.symbols  = const_fields
 dotnet_naming_rule.const_fields_not_underscored.style    = pascalcase
-dotnet_naming_rule.const_fields_not_underscored.severity = suggestion
+dotnet_naming_rule.const_fields_not_underscored.severity = warning
 
 ##############
 # symbols
