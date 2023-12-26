@@ -41,3 +41,6 @@ dotnet_diagnostic.IDE0060.severity = warning
 
 # CA1062: Validate arguments of public methods
 dotnet_diagnostic.CA1062.severity = none
+
+# Specify StringComparison for clarity (note: to noisy - CA1310 should be sufficient)
+dotnet_diagnostic.CA1307.severity = none
