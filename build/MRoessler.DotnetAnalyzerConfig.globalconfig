@@ -30,16 +30,16 @@ dotnet_naming_style.prefix_underscore.required_prefix = _
 dotnet_naming_style.pascalcase.capitalization = pascal_case
 
 
-# NUnit2005: Consider using Assert.That(actual, Is.EqualTo(expected)) instead of Assert.AreEqual(expected, actual)
+# Consider using Assert.That(actual, Is.EqualTo(expected)) instead of Assert.AreEqual(expected, actual)
 dotnet_diagnostic.NUnit2005.severity = suggestion
 
-# CA1822: Mark members as static
+# Mark members as static
 dotnet_diagnostic.CA1822.severity = suggestion
 
-# IDE0060: Remove unused parameter
+# Remove unused parameter
 dotnet_diagnostic.IDE0060.severity = warning
 
-# CA1062: Validate arguments of public methods
+# Validate arguments of public methods
 dotnet_diagnostic.CA1062.severity = none
 
 # Specify StringComparison for clarity (note: to noisy - CA1310 should be sufficient)
@@ -50,3 +50,6 @@ dotnet_diagnostic.CA1848.severity = suggestion
 
 # Implement standard exception constructors
 dotnet_diagnostic.CA1032.severity = suggestion
+
+# Do not initialize unnecessarily
+dotnet_diagnostic.CA1805.severity = suggestion
