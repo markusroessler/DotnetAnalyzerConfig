@@ -47,3 +47,6 @@ dotnet_diagnostic.CA1307.severity = none
 
 # CA1848: Use the LoggerMessage delegates
 dotnet_diagnostic.CA1848.severity = suggestion
+
+# Implement standard exception constructors
+dotnet_diagnostic.CA1032.severity = suggestion
