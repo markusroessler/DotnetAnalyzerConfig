@@ -46,7 +46,10 @@ jobs:
     - name: Publish Github Release
       uses: ncipollo/release-action@v1
       with:
+        name: ${{ inputs.release-version }}
         tag: "release/${{ inputs.release-version }}"
         artifacts: MRoessler.DotnetAnalyzerConfig.${{ inputs.release-version }}.nupkg
         generateReleaseNotes: true
         draft: false
+        prerelease: ${{ github.ref_name != 'main' }}
+        makeLatest: ${{ github.ref_name == 'main' }}
