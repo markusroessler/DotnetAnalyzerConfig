@@ -53,3 +53,6 @@ dotnet_diagnostic.CA1032.severity = suggestion
 
 # Do not initialize unnecessarily
 dotnet_diagnostic.CA1805.severity = suggestion
+
+# Use property instead of Linq Enumerable method (note: performance impact should be negligible)
+dotnet_diagnostic.CA1826.severity = suggestion
