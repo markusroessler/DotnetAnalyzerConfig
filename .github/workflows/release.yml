@@ -20,12 +20,8 @@ jobs:
     steps:
     - uses: actions/checkout@v4
 
-    - uses: nuget/setup-nuget@v1
-      with:
-        nuget-api-key: ${{ secrets.GITHUB_TOKEN }}
-
     - name: Init nuget source
-      run: nuget sources Add -username markusroessler -password ${{ secrets.GITHUB_TOKEN }} -StorePasswordInClearText -name github -Source "https://nuget.pkg.github.com/markusroessler/index.json"
+      run: dotnet nuget add source "https://nuget.pkg.github.com/markusroessler/index.json" --name github --username markusroessler --password ${{ secrets.GITHUB_TOKEN }} --store-password-in-clear-text
 
     - name: Git Config
       run: |
@@ -38,17 +34,17 @@ jobs:
         git push origin "refs/tags/release/${{ inputs.release-version }}"
 
     - name: Pack nuget package
-      run: nuget pack ./DotnetAnalyzerConfig.nuspec -Version ${{ inputs.release-version }}
+      run: dotnet pack -p:Version=${{ inputs.release-version }}
 
     - name: Push nuget package
-      run: nuget push MRoessler.DotnetAnalyzerConfig.${{ inputs.release-version }}.nupkg -ApiKey ${{ secrets.GITHUB_TOKEN }} -Source github
+      run: dotnet nuget push bin/Release/MRoessler.DotnetAnalyzerConfig.${{ inputs.release-version }}.nupkg --api-key ${{ secrets.GITHUB_TOKEN }} --source github
 
     - name: Publish Github Release
       uses: ncipollo/release-action@v1
       with:
         name: ${{ inputs.release-version }}
         tag: "release/${{ inputs.release-version }}"
-        artifacts: MRoessler.DotnetAnalyzerConfig.${{ inputs.release-version }}.nupkg
+        artifacts: bin/Release/MRoessler.DotnetAnalyzerConfig.${{ inputs.release-version }}.nupkg
         generateReleaseNotes: true
         draft: false
         prerelease: ${{ github.ref_name != 'main' }}
