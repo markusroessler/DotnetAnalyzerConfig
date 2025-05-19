@@ -29,10 +29,6 @@ dotnet_naming_style.prefix_underscore.required_prefix = _
 
 dotnet_naming_style.pascalcase.capitalization = pascal_case
 
-
-# Consider using Assert.That(actual, Is.EqualTo(expected)) instead of Assert.AreEqual(expected, actual)
-dotnet_diagnostic.NUnit2005.severity = suggestion
-
 # Mark members as static
 dotnet_diagnostic.CA1822.severity = suggestion
 
@@ -56,3 +52,17 @@ dotnet_diagnostic.CA1805.severity = suggestion
 
 # Use property instead of Linq Enumerable method (note: performance impact should be negligible)
 dotnet_diagnostic.CA1826.severity = suggestion
+
+# CA2007: Do not directly await a Task 
+# note: this is very dangerous in UI code
+dotnet_diagnostic.CA2007.severity = suggestion
+
+# CA1003: Use generic event handler instances
+dotnet_diagnostic.CA1003.severity = suggestion
+
+# CA1859: Use concrete types when possible for improved performance
+dotnet_diagnostic.CA1859.severity = suggestion
+
+# CA1863: Use 'CompositeFormat'
+# can't use with generated resx resources (see https://github.com/dotnet/roslyn-analyzers/issues/7032)
+dotnet_diagnostic.CA1863.severity = suggestion
