@@ -41,6 +41,23 @@ dotnet_diagnostic.CA1822.severity = suggestion
 # Remove unused parameter
 dotnet_diagnostic.IDE0060.severity = warning
 
+# Namespace declaration preferences
+dotnet_diagnostic.IDE0161.severity = suggestion
+csharp_style_namespace_declarations = file_scoped
+
+# Remove unnecessary using directives
+dotnet_diagnostic.IDE0005.severity = suggestion
+
+# Add braces
+dotnet_diagnostic.IDE0011.severity = none
+
+# Remove unnecessary expression value
+dotnet_diagnostic.IDE0058.severity = suggestion
+
+# Use expression body for methods
+dotnet_diagnostic.IDE0022.severity = suggestion
+csharp_style_expression_bodied_methods = when_on_single_line
+
 # Validate arguments of public methods
 dotnet_diagnostic.CA1062.severity = none
 
