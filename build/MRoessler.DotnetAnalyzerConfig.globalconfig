@@ -93,3 +93,6 @@ dotnet_diagnostic.CA1859.severity = suggestion
 # CA1863: Use 'CompositeFormat'
 # can't use with generated resx resources (see https://github.com/dotnet/roslyn-analyzers/issues/7032)
 dotnet_diagnostic.CA1863.severity = suggestion
+
+# IDE0078 Use pattern matching
+dotnet_diagnostic.IDE0078.severity = none
