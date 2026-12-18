@@ -24,6 +24,9 @@ dotnet_naming_symbols.const_fields.required_modifiers = static
 ##############
 # styles
 ##############
+# for some reason the VSCode C# Devkit default is always "warning" with .net11 -> align the default for "dotnet build"
+dotnet_analyzer_diagnostic.category-Style.severity = warning
+
 dotnet_naming_style.prefix_underscore.capitalization = camel_case
 dotnet_naming_style.prefix_underscore.required_prefix = _
 
@@ -96,3 +99,18 @@ dotnet_diagnostic.CA1863.severity = suggestion
 
 # IDE0078 Use pattern matching
 dotnet_diagnostic.IDE0078.severity = none
+
+# IDE0072 Add missing cases to switch expression
+dotnet_diagnostic.IDE0072.severity = suggestion
+
+# IDE0057 Use range operator
+dotnet_diagnostic.IDE0057.severity = none
+
+# IDE0046: Use conditional expression for return
+dotnet_diagnostic.IDE0046.severity = suggestion
+
+# IDE0290: Use primary constructor
+dotnet_diagnostic.IDE0290.severity = suggestion
+
+# IDE0028: Use collection initializers or expressions
+dotnet_diagnostic.IDE0028.severity = suggestion
