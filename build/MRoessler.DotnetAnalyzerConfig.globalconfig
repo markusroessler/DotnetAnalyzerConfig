@@ -114,3 +114,6 @@ dotnet_diagnostic.IDE0290.severity = suggestion
 
 # IDE0028: Use collection initializers or expressions
 dotnet_diagnostic.IDE0028.severity = suggestion
+
+# IDE0305: Use collection expression for fluent
+dotnet_diagnostic.IDE0305.severity = suggestion
